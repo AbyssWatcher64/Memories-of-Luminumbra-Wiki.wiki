@@ -1,10 +1,10 @@
 # Introduction
 # Team Member
-Pol
+[Pol](https://github.com/AbyssWatcher64)
 
-Laura
+[Laura](https://github.com/AuriChan)
 
-Judit
+[Judit](https://github.com/JulaChan)
 
-Zhehao
+[Zhehao](https://github.com/jeremy-zhehaoli)
 # Link to the documentations
