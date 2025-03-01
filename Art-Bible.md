@@ -3,22 +3,24 @@ The main theme of the game is the loss, in this case the loss of a kingdom for a
 
 For the dark, melancholic and fantasy atmosphere, we will use as references games such as Final Fantasy saga, Dark Souls saga, Nier Replicant, I am Setsuna, The Legend of Zelda saga and Octopath Traveler.
 
-![](https://lh3.googleusercontent.com/keep-bbsk/AFgXFlIt-ac50DStelT1UMAbQGlNhKFOw6RxPpx6bDWLAeCUjWfSe3p6gqN23PFpsuEPAjdw0df6GivoxVzDcGUP4l_M1x3RMEPsuqMcnzWcHJxNh-w7Fm4VxQ=s1600)
+![](https://i.imgur.com/FM51YcF.png)
 
 Link to the moodboard:\
 https://www.canva.com/design/DAGgAl5J4qM/FjKFjp-0nSmlH0ihqgbovg/view?utm_content=DAGgAl5J4qM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf84f999206
 
 For all the pixel art technical part, such as sprites, assets, tiles and animations we will use as reference The Legend of Zelda: The Minish Cap, The Legend of Zelda: A Link to the Past, Final Fantasy VI, Final Fantasy IV, Chrono Trigger, Super Metroid and Momodora: Moonlit Farewell.
 
+![](https://i.imgur.com/YqntDdn.png)
+
 Link to the moodboard:\
 https://www.canva.com/design/DAGgCVcZx1w/_dJaMwN2bp5DmiuYOyMbWg/view?utm_content=DAGgCVcZx1w&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6cdc52c0a8
-
-
 
 # Character design
 For designing the characters we will use the character sheets, defining them physically and psychologically and we will do some concepts of them using a semi-realistic style based on different artists that inspire us. The artists that we will use as reference are: Akihiko Yoshida, Jun Suemi, Yoshitaka Amano and Boss Monster Bani.
 
-Link to the moodboard: \
+![](https://i.imgur.com/MJMctTl.png)
+
+Link to the moodboard:\
  https://www.canva.com/design/DAGgCO5RHJw/-2b2GEvdV_8ZPjHIG6e27w/view?utm_content=DAGgCO5RHJw&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0992bbfb26
 
 Then, we have specific inspirations for each character and its description:
@@ -32,8 +34,14 @@ Then, we have specific inspirations for each character and its description:
 * Appearance: Good-looking, a bit underweight, ruggish. Also unshaved and somewhat messy hair. Fit from way of living, but not a lot of muscle mass.
 * Defects: N/A.
 * Heredity: Caucasian.
-* References Moodboard: \
+* References Moodboard:\
 https://www.canva.com/design/DAGgUcVcvR0/rt5WNr8zOCMwUlSh-CHTZQ/view?utm_content=DAGgUcVcvR0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h411a2e5998
+
+![](https://i.imgur.com/mUIJgUv.png)
+
+Concept art:
+
+![](https://i.imgur.com/LvMr1I5.jpeg)
 
 **The young boy - Flink:**
 * Sex: Male
@@ -47,6 +55,12 @@ https://www.canva.com/design/DAGgUcVcvR0/rt5WNr8zOCMwUlSh-CHTZQ/view?utm_content
 * References Moodboard:\
 https://www.canva.com/design/DAGgUoQxtfE/6Pw4tA1o3oR_tW_r4x7yiA/view?utm_content=DAGgUoQxtfE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9a8ee74305
 
+![](https://i.imgur.com/znFBfJH.png)
+
+Concept art:
+
+![](https://i.imgur.com/D3l4FOg.png)
+
 **The maiden - Lys:**
 * Sex: Female.
 * Age: 20 y/o.
@@ -58,6 +72,12 @@ https://www.canva.com/design/DAGgUoQxtfE/6Pw4tA1o3oR_tW_r4x7yiA/view?utm_content
 * Heredity: Caucasian.
 * References Moodboard:\
 https://www.canva.com/design/DAGgVcsEfZY/KQX4xiZALRI9nRZQl0YZpg/view?utm_content=DAGgVcsEfZY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd2b84c0015
+
+![](https://i.imgur.com/u00k8JK.png)
+
+Concept art:
+
+![](https://i.imgur.com/GsL5qz7.png)
 
 **The veteran soldier - Thelmor:**
 * Sex: Male.
@@ -71,6 +91,8 @@ https://www.canva.com/design/DAGgVcsEfZY/KQX4xiZALRI9nRZQl0YZpg/view?utm_content
 * References Moodboard:\
 https://www.canva.com/design/DAGgar8jE50/IJ8GUpOEBleOGY1W7KMCsA/view?utm_content=DAGgar8jE50&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h9876e47f7d
 
+![](https://i.imgur.com/bzPOvZG.png)
+
 **The queen - Sylapsa Feronus:**
 * Sex: Female.
 * Age: 37 y/o.
@@ -82,6 +104,12 @@ https://www.canva.com/design/DAGgar8jE50/IJ8GUpOEBleOGY1W7KMCsA/view?utm_content
 * Heredity: Caucasian.
 * References Moodboard:\
 https://www.canva.com/design/DAGgaCNmV18/NaiB0Ww8Psils-R3EUB9oA/view?utm_content=DAGgaCNmV18&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8e191670ea
+
+![](https://i.imgur.com/37Rs2wL.png)
+
+Concept art:
+
+![](https://i.imgur.com/RS56HzI.jpeg)
 
 **The small girl - Hyla:**
 * Sex: Female.
@@ -95,6 +123,10 @@ https://www.canva.com/design/DAGgaCNmV18/NaiB0Ww8Psils-R3EUB9oA/view?utm_content
 * References Moodboard:\
 https://www.canva.com/design/DAGga_6Ng9M/8KYv_RHDuj-8WUWnAd8ceQ/view?utm_content=DAGga_6Ng9M&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6af3b47a0e
 
+![](https://i.imgur.com/NgEdWOm.png)
+
+Concept art:
+![](https://i.imgur.com/4tLXTtT.png)
 
 # Environment concepts
 
