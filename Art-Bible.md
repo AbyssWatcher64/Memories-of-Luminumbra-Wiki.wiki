@@ -149,10 +149,14 @@ We will also use colors commonly found in nature such as greens, grays, browns, 
 
 Color palette references for **dark** scenes:
 
+![](https://i.imgur.com/5wiw15W.png)
+
 Link to the moodboard:\
 https://www.canva.com/design/DAGgAkvf1fY/mEAZdLqX9M5q0AR_E5vxbg/view?utm_content=DAGgAkvf1fY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h13f54a3368
 
 Color palette references for **bright** scenes:
+
+![](https://i.imgur.com/GuJmcg4.png)
 
 Link to the moodboard:\
 https://www.canva.com/design/DAGgA0HNs44/Jub-tbqwQDHw25tqZ1jwrQ/view?utm_content=DAGgA0HNs44&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h8642f90b01
@@ -172,6 +176,8 @@ https://images.squarespace-cdn.com/content/v1/551a19f8e4b0e8322a93850a/153696870
 # UI/UX Design
 
 The UI will also be done in pixel art. It will be pretty simple, but with a medieval theme (e.g., the frames of the dialogues made of rock).
+
+![](https://i.imgur.com/SWUIF4V.png)
 
 Link to the moodboard:\
 https://www.canva.com/design/DAGgbPjRYHo/Vi5LA-dSxDx7Kfb8vDP7kA/view?utm_content=DAGgbPjRYHo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0831c66acc
