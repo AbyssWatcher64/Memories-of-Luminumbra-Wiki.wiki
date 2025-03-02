@@ -1,3 +1,5 @@
+![](https://i.imgur.com/sX8PpHI.png)
+
 # References of art direction and aesthetic
 The main theme of the game is the loss, in this case the loss of a kingdom for a King, and the desire of seeing the kingdom’s past glory once more in his life. To represent this feeling of pain, nostalgia, solitude and melancholy the game will have a dark and mature tone expressed through the ruined and destroyed environments which make you travel to times past very difficult to be restored. Another key point in the art of the game is the high contrast that we want to create between the darkness of the present world and the lightness of the past world, to show the player what the main character remembers and misses from his kingdom. To achieve this, there will be some concrete scenes which will transport the player to a memory of the King or to an instant of hope impulsed by his companions. The beginning of the game is an example of this environmental and lighting changes, where the main character walks through the destroyed kingdom. He is remembering how it was before the cataclysm, and the kingdom looks very bright, balanced, full of life, with saturated and warm colors.
 
@@ -139,6 +141,8 @@ The environments of our game will be dark landscapes and cities and villages com
 
 Environments references:
 
+![](https://i.imgur.com/zJ1XSzv.png)
+
 # Color palette and lightning schemes
 
 As we are talking about a kingdom in ruins, destroyed by the cataclysm and multiple natural disasters that occurred as a consequence of it, the colors in the vast majority of the game will be moody, dark, and melancholic. For achieving that effect, we will use colors with a low saturation, dead colors in general. 
@@ -168,6 +172,7 @@ The animations will be done using the software Aseprite. They will be implemente
 
 The game will have two views: the first one will be a top-down view for the general movement and exploration through the map; and the second one will be a lateral view for fighting.
 
+![](https://i.imgur.com/Ehanzui.png)
 
 The sprite sheets will have the idle animation, the basic movement animations (walking forward, backward, to the left and to the right), all the attack animations which will be different for each of the characters depending on their roles, using items and the death animation.
 
